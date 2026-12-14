@@ -1,4 +1,6 @@
 import Proofs.SumfreeMax15
+import Proofs.Ms04GaussianUnitCompatibilityAndModpConic
+import Proofs.FiConicOperatorSpectralNorm
 import Proofs.SidonEquivalence
 import Proofs.SchnirelmannSquareBound
 import Proofs.ModTwoPowerUnitPrimeCover
